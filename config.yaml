@@ -36,7 +36,7 @@ params:
       enabled: false
 
   sidebar:
-    subtitle: « one plus one equals three for significantly large values of one. »
+    subtitle: « one plus one equals three for significantly large values of one. »
     compact: false
     avatar:
       enabled: true

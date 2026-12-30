@@ -11,22 +11,23 @@ menu:
 
 Welcome to my page. I will get this place in order one day.
 
-My name is Anton and I'm an ~~undergrad~~ graduate in math and compsci from Arizona State university. My academic focus has been in probability theory and algorithms, so a lot of the material I post here will be in those general areas.
+I'm a software engineer at Relativity Space & 2026 graduate in math and compsci from Arizona State University. On this site I post write ups about random things that interest me in those areas.
 
 I occasionally play CTF(Capture the Flag) competitions with our local uni team, CTF Academy, as well as with Shellphish.
 
-I speak Russian and English and at some point have also studied Spanish and Mandarin (to varying degrees of success).
-
+eng/rus
 
 ### Here's some stuff I like, in no particular order
 
-✶ Stochastic processes and information theory;
+✶ Probability theory, stochastic processes, information theory;
 
 ✶ Random and approximation algorithms;
 
-✶ Competitive programming (but I'm NOT waking up at 6 to do codeforces tournaments...);
+✶ Compiler design;
 
 ✶ Cryptography & cryptanalysis;
+
+✶ Competitive programming (289731 codeforces contests slept through);
 
 ✶ ML - reinforcement learning, diffusion;
 
